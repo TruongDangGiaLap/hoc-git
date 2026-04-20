@@ -1,1 +1,2 @@
 Chào Git, mình đã sửa tệp này lần đầu!
+Đây là tính năng bí mật.
