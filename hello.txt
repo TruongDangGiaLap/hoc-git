@@ -1,3 +1,4 @@
 Chào Git, mình đã sửa tệp này lần đầu!
 Đây là tính năng bí mật.
 Dòng này tôi sửa trực tiếp trên giao diện GitHub!
+Kiem tra dong co PW1100 - Hoan tat
